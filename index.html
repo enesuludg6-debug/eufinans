@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="tr" class="kilitli"><head><meta charset="utf-8"><title>Piyasa ve sektör panosu</title>
+<link rel="preload" as="image" href="muhur3b.webp"><link rel="manifest" href="pano.webmanifest"><link rel="icon" type="image/png" href="logo_simge192.png"><link rel="apple-touch-icon" href="logo_simge180.png"><meta name="apple-mobile-web-app-title" content="EU Finans"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="robots" content="noindex,nofollow"><meta property="og:title" content="EU Finans üye panosu"><meta property="og:description" content="Piyasanın yönü, güçlü sektörler ve öne çıkan hisseler. Üyelere özel."><meta property="og:type" content="website"><meta property="og:url" content="https://enesuludg6-debug.github.io/eufinans/"><meta property="og:image" content="https://enesuludg6-debug.github.io/eufinans/kapak.jpg"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#0c0b08">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&family=Inter+Tight:wght@400..700&display=swap">
+<style>
+:root{color-scheme:light dark;--color-bg:light-dark(#fff,#0b0b0b);--color-panel:light-dark(#faf9f5,#1e1e1d);--color-fg:light-dark(#1b1b19,#f2f1ec);--color-fg-muted:light-dark(#63625c,#a3a29b);--color-border-line:light-dark(#dedcd3,#353533);--color-ok:light-dark(#2a8547,#55c763);--color-warn:light-dark(#a87400,#e5a00d);--color-bad:light-dark(#c0392b,#f28b8b);--mavi:light-dark(#2a78d6,#3a8df0);--cds-text-secondary:var(--color-fg-muted);--cds-chart-reference:light-dark(#99978c,#8a8983);--cds-chart-axis:var(--cds-chart-reference);--cds-chart-grid:light-dark(#e6e4dc,#2e2e2c);--cds-surface-popover:light-dark(#fff,#2b2b29);--cds-border:var(--color-border-line);--cds-shadow-popover:0 4px 16px rgb(0 0 0/.18);--font-anthropic-sans:Inter,system-ui,sans-serif;--font-anthropic-serif:"Source Serif 4",Georgia,serif;--cds-font-size-caption:14px;--cds-font-size-body:16px;--cds-font-size-heading:18px;--cds-font-size-title:28px;--cds-font-weight-medium:550;--cds-gap-md:16px;--cds-gap-xl:32px;--cds-pad-lg:18px;--cds-radius:10px}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--color-bg);color:var(--color-fg);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+main{max-width:1040px;margin:0 auto;padding:20px 16px 48px}
+[hidden]{display:none!important}
+.sg{display:flex;flex-direction:column;gap:var(--cds-gap-xl);color:var(--color-fg);font-family:var(--font-anthropic-sans);font-variant-numeric:tabular-nums}
+.sg h1{font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title);margin:0 0 6px}
+.sg h2{font-size:var(--cds-font-size-heading);font-weight:var(--cds-font-weight-medium);margin:0 0 4px}
+.sg p{margin:0}
+.sg-lead{font-size:var(--cds-font-size-body);line-height:1.55;max-width:70ch}
+.sg-not{color:var(--color-fg-muted);font-size:var(--cds-font-size-caption);line-height:1.5;margin-bottom:12px!important;max-width:75ch}
+.sg-kart{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-lg);min-width:0}
+.sg-kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:var(--cds-gap-md)}
+.sg-kpi .k{color:var(--color-fg-muted);font-size:var(--cds-font-size-caption)}
+.sg-kpi .v{font-family:var(--font-anthropic-serif);font-size:var(--cds-font-size-title);line-height:1.25;margin:4px 0;overflow-wrap:anywhere}
+.sg-kpi .d{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+.sg-iki{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:var(--cds-gap-md)}
+.sg-bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.sg-bar button{font:inherit;font-size:var(--cds-font-size-caption);min-height:36px;padding:6px 14px;border-radius:999px;border:1px solid var(--color-border-line);background:transparent;color:var(--color-fg);cursor:pointer}
+.sg-bar button[aria-pressed="true"]{background:var(--color-fg);color:var(--color-bg);border-color:var(--color-fg)}
+.sg-bar button:focus-visible,.sg-t th button:focus-visible{outline:2px solid var(--color-fg);outline-offset:2px}
+.sg-cz{position:relative;min-height:360px}
+.sg-cz svg{display:block;width:100%}
+.sg-cz text{font-family:var(--font-anthropic-sans);font-size:var(--cds-font-size-caption);fill:var(--cds-text-secondary)}
+.sg-cz text.g{fill:var(--color-fg)}
+.sg-cz text.kose{fill:var(--color-fg-muted);font-weight:var(--cds-font-weight-medium)}
+.sg-tip{position:absolute;pointer-events:none;background:var(--cds-surface-popover);border:1px solid var(--cds-border);box-shadow:var(--cds-shadow-popover);border-radius:var(--cds-radius);padding:8px 10px;font-size:var(--cds-font-size-caption);line-height:1.5;max-width:220px;z-index:2}
+.sg-kay{overflow-x:auto}
+.sg-t{width:100%;border-collapse:collapse;font-size:var(--cds-font-size-caption);min-width:660px}
+.sg-t th,.sg-t td{padding:8px 10px;text-align:right;border-bottom:1px solid var(--color-border-line);white-space:nowrap}
+.sg-t th{color:var(--color-fg-muted);font-weight:var(--cds-font-weight-medium)}
+.sg-t th:first-child,.sg-t td:first-child,.sg-t .sol{text-align:left}
+.sg-t th button{font:inherit;color:inherit;background:none;border:0;padding:4px 0;cursor:pointer;text-align:inherit}
+.sg-t th[aria-sort] button{color:var(--color-fg);text-decoration:underline;text-underline-offset:4px}
+.sg-iyi{color:var(--color-ok)}.sg-kotu{color:var(--color-bad)}
+.sg details{font-size:var(--cds-font-size-caption);line-height:1.6;color:var(--color-fg-muted)}
+.sg summary{cursor:pointer;color:var(--color-fg);padding:6px 0}
+.sg-secim{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:10px}
+.sg-yonad{font-family:var(--font-anthropic-serif);font-size:clamp(34px,7vw,56px);line-height:1.1;margin:4px 0 10px}
+.sg-yon .sg-not{margin-bottom:6px!important}
+.sg-yonk{display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;width:100%;text-align:left;font:inherit;color:inherit;cursor:pointer}
+.sg-yonk[aria-pressed="true"]{border-color:var(--color-fg)}
+.sg-yonk:focus-visible{outline:2px solid var(--color-fg);outline-offset:2px}
+.sg-yonk .k{color:var(--color-fg-muted);font-size:var(--cds-font-size-caption)}
+.sg-yonk .v{font-size:var(--cds-font-size-heading);font-weight:var(--cds-font-weight-medium);margin:4px 0}
+.sg-yonk .d{font-size:var(--cds-font-size-caption);line-height:1.5;min-height:3em}
+.sg-olcu{margin-top:12px;font-size:var(--cds-font-size-caption)}
+.sg-olcu div{display:flex;justify-content:space-between;gap:12px;padding:6px 0;border-top:1px solid var(--color-border-line)}
+.sg-olcu span{color:var(--color-fg-muted)}.sg-olcu b{font-weight:var(--cds-font-weight-medium);text-align:right}
+.sg-ucl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:var(--cds-gap-md)}
+.sg-renk{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);margin-bottom:8px}
+.sg-renk i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.sg-donem{position:sticky;top:0;z-index:3;display:grid;grid-template-columns:repeat(6,1fr);gap:4px;background:var(--color-bg);padding:10px 0;margin-top:4px}
+.sg-donem button{font:inherit;font-size:var(--cds-font-size-caption);min-height:40px;padding:4px 2px;border:1px solid var(--color-border-line);border-radius:var(--cds-radius);background:transparent;color:var(--color-fg);cursor:pointer;white-space:nowrap}
+.sg-donem button[aria-pressed="true"]{background:var(--color-fg);color:var(--color-bg);border-color:var(--color-fg)}
+.sg-donem button:focus-visible,.sg-str:focus-visible,.sg-dahafazla:focus-visible{outline:2px solid var(--color-fg);outline-offset:2px}
+.sg-str{display:grid;grid-template-columns:minmax(0,11fr) minmax(0,8fr) 66px;gap:12px;align-items:center;width:100%;box-sizing:border-box;min-height:48px;padding:8px 0;border:0;border-bottom:1px solid var(--color-border-line);background:none;color:var(--color-fg);font:inherit;text-align:left}
+button.sg-str{cursor:pointer}
+:is(#sektorler,#altlar){max-width:760px;width:100%}
+button.sg-str .ad{padding-left:18px;text-indent:-18px}
+button.sg-str .ad::before{text-indent:0;content:"▸";display:inline-block;width:18px;color:var(--color-fg-muted)}
+button.sg-str[aria-expanded="true"] .ad::before{content:"▾"}
+button.sg-str[aria-expanded="true"]{font-weight:var(--cds-font-weight-medium)}
+.sg-str b{font-weight:var(--cds-font-weight-medium);text-align:right;white-space:nowrap}
+.sg-str small{color:var(--color-fg-muted);font-size:var(--cds-font-size-caption);margin-left:6px}
+.sg-str em{display:block;font-style:normal;font-weight:400;text-indent:0;color:var(--color-fg-muted);font-size:var(--cds-font-size-caption);line-height:1.4}
+.sg-ara{display:block;width:100%;max-width:none;box-sizing:border-box;font:inherit;min-height:44px;margin-top:12px;padding:8px 14px;border:1px solid var(--color-border-line);border-radius:var(--cds-radius);background:transparent;color:var(--color-fg)}
+.sg-ara:focus-visible{outline:2px solid var(--color-fg);outline-offset:2px}
+.sg-str .yol{position:relative;height:8px}.sg-str .yol i{position:absolute;top:0;height:8px;min-width:2px;border-radius:2px;background:var(--color-fg-muted)}
+.sg-str .yol .arti{background:var(--color-ok)}.sg-str .yol .eksi{background:var(--color-bad)}
+.sg-str.endeks{min-height:36px;color:var(--color-fg-muted)}
+.sg-str.endeks b{font-weight:400}
+:is(#sektorler,#altlar)>:is([data-draw="sek_liste"],[data-draw="alt_liste"])>.sg-lst>.sg-str.endeks .ad{padding-left:18px}
+.sg-ic{padding:4px 0 20px 18px;border-bottom:1px solid var(--color-border-line)}
+.sg-ic.his{padding-bottom:12px}.sg-ic.his h3{margin-top:8px}
+.sg-str .guclu{color:var(--color-fg);font-weight:var(--cds-font-weight-medium)}
+.sg-str.vurgu{background:var(--color-panel);box-shadow:inset 3px 0 0 var(--color-fg);padding-left:10px}
+.sg-hep{font:inherit;font-size:var(--cds-font-size-caption);color:var(--color-fg);background:none;border:0;padding:12px 0;min-height:44px;cursor:pointer;text-decoration:underline;text-underline-offset:4px}
+.sg-ic h3{font-size:var(--cds-font-size-caption);font-weight:var(--cds-font-weight-medium);color:var(--color-fg-muted);margin:16px 0 0}
+.sg-ic .sg-str{min-height:42px;font-size:var(--cds-font-size-caption)}
+.sg-ic:not(.his)>h3{color:var(--color-fg);font-size:var(--cds-font-size-body);margin-top:22px}
+.sg-yl .arti{color:var(--color-ok)}.sg-yl .eksi{color:var(--color-bad)}.sg-yl>div{padding:12px 0;border-bottom:1px solid var(--color-border-line);max-width:760px}.sg-yl .bas{display:flex;justify-content:space-between;align-items:baseline}.sg-yl .bas span{font-weight:var(--cds-font-weight-medium)}.sg-yl .bas b{font-size:var(--cds-font-size-title)}.sg-yl em{display:block;font-style:normal;color:var(--color-fg-muted);font-size:var(--cds-font-size-caption);margin-top:3px}
+.sg-lo{margin:0 0 14px;padding:14px 0;border-bottom:1px solid var(--color-border-line)}.sg-lo h3{margin:0 0 4px}.sg-lo>.sg-not{margin:0 0 6px}.sg-lo .st{padding:10px 0;border-top:1px solid var(--color-border-line)}.sg-lo .st:first-of-type{border-top:0}.sg-lo .st small{color:var(--color-fg-muted);margin-left:8px}.sg-lo .st em{display:block;font-style:normal;color:var(--color-fg-muted);font-size:var(--cds-font-size-caption);line-height:1.45;margin-top:3px}.sg-lo p.kisa{margin:6px 0;font-size:var(--cds-font-size-caption)}.sg-lo summary{cursor:pointer;font-weight:var(--cds-font-weight-medium);padding:4px 0}
+.sg-str .ld{display:block;text-indent:0;margin-top:3px;font-size:var(--cds-font-size-caption);font-weight:var(--cds-font-weight-medium);line-height:1.4}.sg-str .ld.lider{color:var(--color-ok)}.sg-str .ld.erken{color:var(--color-fg-muted)}.sg-str .ld.yeni,.sg-str em.ldi.yeni{color:var(--mavi,#2f6fde)}.sg-str em.ldi{margin-top:3px}
+.sg-str .et,.sg-tb .et{display:inline-block;margin-left:0;text-indent:0;font-weight:var(--cds-font-weight-medium);border:1px solid currentColor;border-radius:999px;padding:0 7px;line-height:1.5}.sg-str .et.karar{opacity:.72}.sg-str .et.saglam{color:var(--color-ok)}.sg-str .et.guclu,.sg-str .et.aday{color:var(--mavi,#2f6fde)}.sg-str .et.yorul,.sg-tb .et.yorul{color:var(--color-warn)}.sg-tb .et.saglam{color:var(--color-ok)}.sg-gd{margin:12px 0 0;font-size:var(--cds-font-size-caption)}
+.sg-ic>.sg-not{margin:4px 0 0!important}
+.sg-lid>div{display:grid;grid-template-columns:minmax(0,1fr) repeat(3,62px);gap:4px;align-items:center;padding:8px 0;border-bottom:1px solid var(--color-border-line);font-size:var(--cds-font-size-caption)}.sg-lid>.bas{color:var(--color-fg-muted);padding:6px 0 4px}.sg-lid>div>:not(:first-child){text-align:right;white-space:nowrap}
+.sg-tb{display:grid;grid-template-columns:minmax(0,1fr) 104px 62px;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid var(--color-border-line)}.sg-tb .alt{grid-column:1/-1;margin-top:-4px}.sg-tb .et{font-size:var(--cds-font-size-caption);white-space:nowrap}.sg-tb .ad em{display:block;font-style:normal;color:var(--color-fg-muted);font-size:var(--cds-font-size-caption);line-height:1.4}.sg-tb .ad em.buyu{color:var(--color-ok)}.sg-tb b{font-weight:var(--cds-font-weight-medium);text-align:right;white-space:nowrap}.sg-tb .arti{color:var(--color-ok)}.sg-tb svg{display:block;width:104px;height:40px}#taban h3{font-size:var(--cds-font-size-body);font-weight:var(--cds-font-weight-medium);margin:20px 0 0}#taban>*{max-width:760px}#taban .sg-gg{margin:12px 0 0}.sg-by{background:var(--color-panel);border:1px solid var(--color-border-line);border-left:3px solid var(--color-ok);border-radius:var(--cds-radius,8px);padding:4px 14px 12px;margin:12px 0 0}.sg-by .sg-tb{border:0}.sg-by+.sg-not{margin-top:12px!important}.sg-by p{margin:4px 0 0;font-size:var(--cds-font-size-caption);line-height:1.5}.sg-by p b{font-weight:var(--cds-font-weight-medium)}.sg-by .pn{font-size:var(--cds-font-size-body);font-weight:var(--cds-font-weight-medium)}
+.sg-lid b{font-weight:var(--cds-font-weight-medium)}.sg-lid .arti{color:var(--color-ok)}.sg-lid .eksi{color:var(--color-bad)}.sg-lid em{display:block;font-style:normal;color:var(--color-fg-muted);line-height:1.4}.sg-lid em.buyu{color:var(--color-ok)}
+.sg-kt{display:flex;align-items:baseline;gap:12px;margin:4px 0 14px}.sg-kt b{font-family:var(--font-anthropic-serif);font-weight:400;font-size:44px;line-height:1}.sg-kt span{font-size:var(--cds-font-size-heading);font-weight:var(--cds-font-weight-medium)}
+.sg-kb{position:relative;height:10px;border-radius:5px;background:linear-gradient(90deg,var(--color-bad),var(--color-warn) 50%,var(--color-ok))}.sg-kb i{position:absolute;top:-5px;width:4px;height:20px;margin-left:-2px;border-radius:2px;background:var(--color-fg);box-shadow:0 0 0 2px var(--color-panel)}
+.sg-ku{display:flex;justify-content:space-between;color:var(--color-fg-muted);font-size:var(--cds-font-size-caption);margin-top:6px}
+.sg-tk{max-width:760px}.sg-tk h3{font-size:var(--cds-font-size-body);font-weight:var(--cds-font-weight-medium);margin:18px 0 0;padding-bottom:6px;border-bottom:1px solid var(--color-border-line)}
+.sg-tk>div{display:grid;grid-template-columns:52px minmax(0,1fr);gap:0 10px;padding:9px 0;border-bottom:1px solid var(--color-border-line)}.sg-tk>div>span{color:var(--color-fg-muted);font-variant-numeric:tabular-nums}.sg-tk em{display:block;font-style:normal;color:var(--color-fg-muted);font-size:var(--cds-font-size-caption)}.sg-tk em b{color:var(--color-fg);font-weight:var(--cds-font-weight-medium)}
+.sg-nav{position:sticky;top:0;z-index:20;display:flex;gap:8px;overflow-x:auto;padding:10px 0;background:var(--color-bg,Canvas);scrollbar-width:none;-webkit-overflow-scrolling:touch}.sg-nav::-webkit-scrollbar{display:none}.sg-nav button{flex:none;font:inherit;font-size:var(--cds-font-size-caption);min-height:40px;padding:6px 14px;border:1px solid var(--color-border-line);border-radius:999px;background:var(--color-panel);color:var(--color-fg);cursor:pointer;white-space:nowrap}.sg-nav button:focus-visible{outline:2px solid var(--color-fg);outline-offset:-2px}
+.sg section[id],.sg details[id]{scroll-margin-top:72px}
+.sg-kp>summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:10px;min-height:44px}.sg-kp>summary::-webkit-details-marker{display:none}.sg-kp>summary::before{content:"▸";color:var(--color-fg-muted)}.sg-kp[open]>summary::before{content:"▾"}.sg-kp>summary h2{margin:0}
+[data-draw="eski_veri"]:empty{display:none}.sg-uy{margin:0;padding:12px 16px;border:1px solid var(--color-bad);border-left-width:4px;border-radius:var(--cds-radius,8px);background:var(--color-panel);color:var(--color-bad);font-weight:var(--cds-font-weight-medium)}
+.sg .sg-sb{margin:4px 0 8px;font-size:22px;line-height:1.25;font-weight:var(--cds-font-weight-medium)}.sg .sg-mb{margin:16px 0 2px;color:var(--color-fg);font-weight:var(--cds-font-weight-medium)}.sg #secim .sg-sc{margin:0!important;padding:0!important;border:0!important;border-bottom:1px solid var(--color-border-line)!important;border-radius:0!important;background:none!important;box-shadow:none!important}.sg #secim .sg-sc>summary{cursor:pointer;list-style:none;display:flex;width:auto;max-width:none;gap:12px;margin:0;padding:12px 0!important;border:0!important;border-radius:0!important;background:none!important;color:var(--color-fg)}.sg #secim .sg-sc>summary .ad{flex:1;min-width:0}.sg-sc>summary::-webkit-details-marker{display:none}.sg #secim .sg-sc[open]{padding-bottom:12px!important}.sg-md{display:grid;grid-template-columns:20px minmax(0,1fr);gap:4px;padding:6px 0 6px 8px;line-height:1.45}.sg-md i{font-style:normal;color:var(--color-fg-muted)}.sg-md i.arti{color:var(--color-ok)}.sg-md i.eksi{color:var(--color-bad)}.sg-md em{display:block;font-style:normal;color:var(--color-fg-muted);font-size:var(--cds-font-size-caption)}
+.sg-oz p{margin:0 0 8px}.sg-oz p.sg-not{margin:0!important}.sg-oz b,.sg-hs b{font-weight:var(--cds-font-weight-medium)}
+.sg-hs{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:center;width:100%;max-width:760px;font:inherit;color:inherit;text-align:left;background:none;border:0;border-bottom:1px solid var(--color-border-line);padding:10px 0;min-height:44px}button.sg-hs{cursor:pointer}.sg-hs em{display:block;font-style:normal;color:var(--color-fg-muted);font-size:var(--cds-font-size-caption);line-height:1.4}.sg-hs b{white-space:nowrap}.sg-hs .arti{color:var(--color-ok)}.sg-hs .eksi{color:var(--color-bad)}
+.sg-sd{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:0 32px}.sg-sd h3{font-size:var(--cds-font-size-body);font-weight:var(--cds-font-weight-medium);margin:16px 0 0}
+.sg-hk{max-width:760px;background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius,8px);padding:14px 16px}.sg-hk>.bas strong{font-size:var(--cds-font-size-title);font-weight:var(--cds-font-weight-medium);margin-right:10px}.sg-hk>.bas span{color:var(--color-fg-muted)}.sg-hk .son{margin:4px 0 8px;font-weight:var(--cds-font-weight-medium)}.sg-hk .son.iyi{color:var(--color-ok)}
+.sg-tr{margin:-4px 0 8px;color:var(--color-bad);font-weight:var(--cds-font-weight-medium)}.sg-ag{max-width:760px;box-sizing:border-box;background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius,8px);padding:18px 16px}.sg-ag{margin:0 0 14px}.sg-ag .ust{margin:0 0 6px!important}.sg-ag .bas{display:flex;align-items:baseline;gap:12px}.sg-ag .bas b{font-family:var(--font-anthropic-serif);font-weight:400;font-size:44px;line-height:1}.sg-ag .bas span{font-size:var(--cds-font-size-heading);font-weight:var(--cds-font-weight-medium)}.sg-ag .cub{height:6px;border-radius:3px;background:var(--color-border-line);margin:14px 0 18px}.sg-ag .cub i{display:block;height:6px;border-radius:3px;background:var(--color-fg)}.sg-ag .hv{max-width:330px;margin:0 auto}.sg-ag .hv svg{display:block;width:100%;height:auto;overflow:visible}.sg-ag .alt{display:grid;grid-template-columns:1fr 1fr;gap:16px;border-top:1px solid var(--color-border-line);margin-top:18px;padding-top:14px}.sg-ag .alt b{display:block;font-weight:var(--cds-font-weight-medium);font-size:22px}.sg-ag .alt span{color:var(--color-fg-muted);font-size:var(--cds-font-size-caption)}
+.hy{--c:var(--color-fg-muted);--s:color-mix(in srgb,var(--color-fg-muted) 58%,var(--color-panel));--d:var(--color-panel);--g:#f2f1ec;--p:#141413;--gs:var(--color-fg-muted);fill:var(--d);stroke:var(--c);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}.hy-nefes{transform-origin:122px 180px;animation:hy-nefes 3.2s ease-in-out infinite}.hy-kafa{animation:hy-kafa 3.2s ease-in-out infinite}.hy-kanL{transform-origin:106px 100px;animation:hy-kanL 2.2s ease-in-out infinite}.hy-suz{animation:hy-suz 2.8s ease-in-out infinite}.hy-zz{animation:hy-zz 3s ease-out infinite}.hy-koz{animation:hy-koz 1.4s ease-in-out infinite}@keyframes hy-nefes{50%{transform:scaleY(1.025)}}@keyframes hy-kafa{50%{translate:0 2px}}@keyframes hy-kanL{50%{transform:rotate(7deg)}}@keyframes hy-suz{50%{transform:translateY(-4px)}}@keyframes hy-zz{0%{opacity:0}25%{opacity:1}100%{opacity:0;translate:6px -12px}}@keyframes hy-koz{50%{opacity:.4}}@media(prefers-reduced-motion:reduce){[class^="hy-"]{animation:none}}
+[data-draw="uye_sifre"]:empty{display:none}.sg-sf b{display:block;font-family:var(--font-mono,ui-monospace,monospace);font-size:22px;font-weight:var(--cds-font-weight-medium);letter-spacing:.03em;margin:4px 0;user-select:all;overflow-wrap:anywhere}.sg-sf button{font:inherit;font-size:var(--cds-font-size-caption);min-height:40px;padding:6px 14px;margin-top:8px;border:1px solid var(--color-border-line);border-radius:999px;background:transparent;color:var(--color-fg);cursor:pointer}.sg-dha{margin:0!important;padding-left:22px}.sg #daha>.sg-dhi{color:var(--color-fg);font-size:var(--cds-font-size-body)}.sg-dhi{display:flex;flex-direction:column;gap:var(--cds-gap-xl);padding-top:20px}.sg-km{max-width:760px}.sg-km>div{display:grid;grid-template-columns:20px minmax(0,1fr) auto;gap:2px 8px;align-items:baseline;padding:10px 0;border-bottom:1px solid var(--color-border-line)}.sg-km>div>i{font-style:normal;color:var(--color-ok)}.sg-km>.sira>i{color:var(--color-fg-muted)}.sg-km em{font-style:normal;color:var(--color-fg-muted);font-size:var(--cds-font-size-caption);white-space:nowrap}.sg-km .cub{grid-column:2/-1;height:4px;border-radius:2px;background:var(--color-border-line);margin-top:6px}.sg-km .cub i{display:block;height:4px;border-radius:2px;background:var(--color-fg)}.sg-km+.sg-not,.sg-ay+.sg-not,.sg-ayo+.sg-not{margin-top:8px!important}.sg-ay{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;max-width:760px;margin-top:10px}@media(min-width:700px){.sg-ay{grid-template-columns:repeat(6,minmax(0,1fr))}}.sg-ay>div{border:1px solid var(--color-border-line);border-radius:var(--cds-radius,8px);background:var(--color-panel);padding:10px 12px}.sg-ay span,.sg-ay em{display:block;font-style:normal;color:var(--color-fg-muted);font-size:var(--cds-font-size-caption)}.sg-ay b{display:block;font-size:18px;line-height:1.4;font-weight:var(--cds-font-weight-medium);white-space:nowrap}.sg-ay .arti{color:var(--color-ok)}.sg-ay .eksi{color:var(--color-bad)}.sg-sto{grid-template-columns:repeat(2,minmax(0,1fr))!important}.sg-st{max-width:760px;margin:10px 0 0}.sg-st>div{display:grid;grid-template-columns:minmax(0,1fr) auto 84px;gap:12px;align-items:baseline;padding:10px 0;border-bottom:1px solid var(--color-border-line)}.sg-st span{font-weight:var(--cds-font-weight-medium)}.sg-st small,.sg-st em{font-style:normal;font-weight:400;color:var(--color-fg-muted);font-size:var(--cds-font-size-caption)}.sg-st b{text-align:right;font-weight:var(--cds-font-weight-medium);white-space:nowrap}.sg-st .arti{color:var(--color-ok)}.sg-st .eksi{color:var(--color-bad)}.sg-st+.sg-not{margin-top:8px!important}.sg-ayo{margin:12px 0 0!important;max-width:760px}.sg-gt{max-width:760px;min-height:0}.sg-dg{margin:0 0 14px;padding:0 0 0 18px;line-height:1.5}.sg-dg li{margin:4px 0}h3.sg-gb{font-size:var(--cds-font-size-body);font-weight:var(--cds-font-weight-medium);margin:18px 0 0}.sg-hs .ad em.eksi{color:var(--color-bad)}.sg-kr{max-width:760px}.sg-kr>div{grid-template-columns:minmax(0,1fr) 44px 52px 84px}#karne [data-draw]>p{margin:0 0 8px}
+.sg-hl{list-style:none;margin:12px 0 0;padding:0}.sg-hl li{display:grid;grid-template-columns:20px minmax(0,1fr);gap:6px;padding:5px 0;margin:0}.sg-hl i{font-style:normal}.sg-hl .evet i{color:var(--color-ok)}.sg-hl .hayir i{color:var(--color-bad)}.sg-hl .notr i{color:var(--color-fg-muted)}
+.sg-dahafazla{font:inherit;color:var(--color-fg);background:none;border:1px solid var(--color-border-line);border-radius:var(--cds-radius);min-height:48px;padding:10px 16px;cursor:pointer;text-align:left;width:100%}
+.sg-dahafazla::before{content:"▸ "}.sg-dahafazla[aria-expanded="true"]::before{content:"▾ "}
+.sg-cp{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 10px}.sg-cp button{font:inherit;font-size:var(--cds-font-size-caption);min-height:40px;padding:6px 14px;border:1px solid var(--color-border-line);border-radius:999px;background:transparent;color:var(--color-fg);cursor:pointer}.sg-cp button[aria-pressed="true"]{background:var(--color-fg);color:var(--color-bg);border-color:var(--color-fg)}.sg-ss{display:grid;grid-template-columns:1fr 1fr;gap:8px;max-width:760px}.sg-sc{font:inherit;font-size:16px;min-height:44px;width:100%;padding:8px 10px;border:1px solid var(--color-border-line);border-radius:var(--cds-radius);background:var(--color-bg);color:var(--color-fg)}.sg-cp button:focus-visible,.sg-sc:focus-visible{outline:2px solid var(--color-fg);outline-offset:2px}.sg-szn{margin:14px 0 4px!important;font-weight:var(--cds-font-weight-medium)}.sg-nt{margin:4px 0 12px}.sg-nt p{margin:0}.sg-nt p.sg-not{margin:0!important}.sg-nt b{font-weight:var(--cds-font-weight-medium);font-size:var(--cds-font-size-heading)}.sg-nt .cub{height:6px;border-radius:3px;background:var(--color-border-line);margin:8px 0}.sg-nt .cub i{display:block;height:6px;border-radius:3px;background:var(--color-fg)}
+.sg-eski{display:flex;flex-direction:column;gap:var(--cds-gap-xl)}.sg-eski[hidden]{display:none}
+.sg .sg-e5{display:flex!important;flex-wrap:wrap;gap:6px;margin-top:6px;font-style:normal}.sg .sg-e5 span{border:1px solid color-mix(in srgb,currentColor 30%,transparent);border-radius:8px;padding:2px 8px;white-space:nowrap}.sg .sg-e5 b{font-size:inherit;min-width:0;padding:0}
+.sg-kr2{max-width:760px}.sg-kr2>div{padding:16px 0;border-bottom:1px solid var(--color-border-line)}.sg-kr2 .bas{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 14px;align-items:baseline}.sg-kr2 .kod{font-size:20px;font-weight:600}.sg-kr2 .krr{font-size:18px;font-weight:600}.sg-kr2 p.km{font-weight:600}.sg h3.sg-al{margin:22px 0 2px;font-size:19px}.sg p.krr2{margin:0;font-size:19px;font-weight:600}.sg-kd ul.kn,.sg-kd ol.kn{margin:4px 0 0;padding:0 0 0 22px}.sg-kd .kn li{margin:4px 0;max-width:60ch}.sg p.sg-gn{max-width:62ch;margin:6px 0 0}.sg-kr2 p{margin:6px 0 0;max-width:62ch}.sg-kr2 p.sg-not{margin:4px 0 0!important}.sg-krs{color:var(--color-warn)}.sg-kd{margin-top:8px}.sg-kd summary{cursor:pointer;min-height:44px;display:list-item;line-height:44px}.sg-kd .adm{display:block;margin-top:12px}.sg-kd dl{margin:4px 0 0}.sg-kd dl>div{padding:8px 0;border-top:1px solid var(--color-border-line)}.sg-kd dt{display:flex;justify-content:space-between;gap:14px}.sg-kd dt span{white-space:nowrap;margin:0!important}.sg-kd dd{margin:2px 0 0;max-width:62ch;color:var(--color-fg-muted,inherit)}.sg-pl,.sg-pg{max-width:760px}.sg-hg h2{margin:0 0 4px}.sg-hg p.sg-not{margin:0 0 6px!important}.sg-hg ul{margin:0;padding:0 0 0 18px;line-height:1.5}.sg-hg li{margin:4px 0}[data-draw="hosgeldin"]:empty{display:none}.kilitli main>.sg{display:none}#kapi{max-width:420px;margin:6vh auto 0;display:flex;flex-direction:column;font-size:var(--cds-font-size-body)}#kapi .hv{width:220px;margin:0 auto 8px}#kapi .hv svg{display:block;width:100%;height:auto;overflow:visible}#kapi .hy{--d:var(--color-bg)}#kapi h1{font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title);margin:0 0 16px;text-align:center}#kapi label{font-weight:var(--cds-font-weight-medium)}#kapi p{margin:4px 0 0!important;min-height:1.5em}#kapi .sg-ara{font-size:18px;letter-spacing:.04em}#kapi button{font:inherit;font-weight:var(--cds-font-weight-medium);min-height:48px;margin-top:10px;border:0;border-radius:var(--cds-radius);background:var(--color-fg);color:var(--color-bg);cursor:pointer}#kapi button:disabled{opacity:.6}#kapi button:focus-visible{outline:2px solid var(--color-fg);outline-offset:2px}.sg-ls{display:grid;grid-template-columns:minmax(0,1fr) 44px;align-items:center;max-width:760px;border-bottom:1px solid var(--color-border-line)}.sg-ls .sg-hs{border-bottom:0}.sg-ls .sil{font:inherit;font-size:20px;line-height:1;color:var(--color-fg-muted);background:none;border:0;min-height:44px;cursor:pointer}.sg-ld{font:inherit;font-size:var(--cds-font-size-caption);color:var(--color-fg);background:none;border:1px solid var(--color-border-line);border-radius:999px;min-height:40px;padding:6px 14px;margin:0 8px 8px 0;cursor:pointer}.sg-ld:focus-visible,.sg-ls .sil:focus-visible{outline:2px solid var(--color-fg);outline-offset:2px}.sg-lo{margin:10px 0 0}.sg-ls-oz{margin:14px 0 4px!important}#listem .sg-ara{max-width:760px}.sg-hk .sg-ld{margin:10px 8px 0 0}.sg-ln{margin:14px 0 6px}.sg-ln p{margin:0 0 6px}.sg-ln .cub{margin:12px 0}.sg-ln p.sg-not{margin:0 0 4px!important}.sg-ntl{font:inherit;color:inherit;background:none;border:0;padding:4px 0;cursor:pointer;text-decoration:underline;text-underline-offset:4px}.sg-ntl:focus-visible{outline:2px solid var(--color-fg);outline-offset:2px}.sg-ldg{max-width:760px;margin:18px 0}.sg-ldg em.arti{color:var(--color-ok)}.sg-ldg em.eksi{color:var(--color-bad)}.sg-pg{margin:0 0 8px;font-size:var(--cds-font-size-body)}
+/* OKUNUR (Enes 24.12.2026 14:41 onayladı): yalnız yazı boyu, renk, kalınlık, aralık. Sıra, menü ve bölümler aynı kalır. */
+:root{--cds-font-size-caption:16px;--cds-font-size-body:17px;--cds-font-size-heading:20px;--cds-font-size-title:30px;--cds-font-weight-medium:600;--color-fg-muted:light-dark(#4d4c47,#c6c5be);--color-fg:light-dark(#141413,#f7f6f2)}
+body{font-size:17px}
+.sg h2{line-height:1.25}
+/* bölümler birbirinden ayrılsın */
+.sg>section:not(.sg-kart):not(#yon_endeks){border-top:1px solid var(--color-border-line);padding-top:28px}
+.sg-not{line-height:1.5}
+/* hisse satırı: kod büyük ve kalın, ad ve gerekçe altında */
+.sg-hs{padding:14px 0}.sg-hs .ad,.sg-pl .ad{font-size:20px;font-weight:600;line-height:1.3}
+.sg-hs .ad em,.sg-pl .ad em{font-weight:400;line-height:1.45}.sg-hs .ad em:first-of-type{color:var(--color-fg)}
+.sg-hs>b{font-size:18px}
+/* sektör satırı: ad tam genişlikte, çubuk altında */
+@media(max-width:600px){:is(#sektorler,#altlar)>:is([data-draw=sek_liste],[data-draw=alt_liste]) .sg-str{grid-template-columns:minmax(0,1fr) auto;gap:8px 12px;padding:14px 0}
+:is(#sektorler,#altlar)>:is([data-draw=sek_liste],[data-draw=alt_liste]) .sg-str .yol{grid-column:1/-1;grid-row:2;margin-left:18px}}
+:is(#sektorler,#altlar)>:is([data-draw=sek_liste],[data-draw=alt_liste])>.sg-lst>.sg-str:not(.endeks){font-weight:600;font-size:18px}
+:is(#sektorler,#altlar) .sg-str em{line-height:1.45}.sg-str .yol,.sg-str .yol i{height:10px;border-radius:3px}
+.sg-str .et{font-size:14px}
+/* sayı satırları */
+.sg-olcu{font-size:17px}.sg-olcu div{padding:10px 0}
+.sg-tk>div{grid-template-columns:58px minmax(0,1fr);padding:12px 0}.sg-tk h3{font-size:18px}
+.sg-km>div{padding:14px 0}
+.sg-donem button{font-size:14px;padding:4px 0}
+.sg-str .et{margin-left:0}
+.sg-cz text{font-size:14px}
+/* uzun taban satırı: yüzdeye yer aç, etiket taşmasın */
+.sg-tb{grid-template-columns:minmax(0,1fr) 104px 72px;padding:14px 0}.sg-tb .et{font-size:14px}
+@media(max-width:600px){.sg-tb{grid-template-columns:minmax(0,1fr) 72px 70px;gap:8px}.sg-tb svg{width:72px}.sg-tb .et{padding:0 6px;font-size:13px}}
+/* küçük tablolar: üç sayı sütunu taşmasın */
+.sg-lid>div{font-size:15px;padding:10px 0}.sg-lid:not(.sg-kr)>div{grid-template-columns:minmax(0,1fr) repeat(3,70px)}.sg-kr>div{grid-template-columns:minmax(0,1fr) 44px 62px 84px}
+.sg-tb .ad{font-size:19px;font-weight:600}.sg-tb .ad em{font-weight:400}
+.sg-hs .ad,.sg-tb .ad{color:var(--color-fg)}.sg-lid>div>:first-child{overflow-wrap:anywhere;hyphens:auto}
+/* SAHNE (Enes 26.12.2026: "dünyanın en havalı, en lüks, en profesyonel sitesi" + 16.24'te attığı 6 örnek: Élevé, Bili, Mr. L, Inter oyuncu sayfası, Gazu, MogFlix). okunur üstüne gelir; yazı, sayı, sıra değişmez.
+   Örneklerden alınan ortak dil: sinema gibi tam genişlik açılış görseli, siyah zemin, IŞIK SAÇAN TEK RENK (kehribar), cam paneller, yüzen hap menü, büyük sıkı yazı, vurgulu son sözcük, halka göstergeler (Inter), dolu tek öne çıkan kutu.
+   LOGO RENKLERİ (Enes 26.12.2026: "buna biraz bizim logolarımızdan bir şeyler ekle, renk olarak"): mürekkep #15140f zemin ailesi, krem #f2efe6 = BİZ ve SEÇİLİ (madalyon kabartması, halkalar, seçili düğme, portföyümüz); kehribar yalnız ışık ve vurgu.
+   Yeşil/kırmızı yalnız iyi/kötü. Görseller 3b/ ile bizim mühür ve hayvan çizimlerimizden üretildi; hazır fotoğraf yoktur. */
+:root,:root[data-theme=dark],:root[data-theme=light]{color-scheme:dark}
+:root{--color-bg:#0c0b08;--color-panel:#15140f;--ic:#1f1d16;--color-fg:#f2efe6;--color-fg-muted:#b8b2a2;--color-border-line:#2b2820;--color-ok:#62d49c;--color-bad:#ff7684;--color-warn:#b8b2a2;--am:#ff9a4d;--krem:linear-gradient(135deg,#fbf8ef,#f2efe6 50%,#dcd4bf);--mur:#15140f;--mavi:var(--am);--isik:linear-gradient(135deg,#ffc07f,#ff8a35 55%,#f2641a);--cds-chart-reference:#7d7167;--cds-chart-grid:#24221b;--cds-surface-popover:#292620;--cds-radius:16px;--cds-gap-xl:16px;--bas:"Inter Tight","Inter Display",Inter,system-ui,sans-serif;--font-anthropic-serif:var(--bas);--cds-font-size-caption:16px;--cds-font-size-body:18px;--cds-font-size-title:36px;--yan:14px;--ic-b:20px}
+html{scroll-behavior:smooth}body{font-size:18px;-webkit-font-smoothing:antialiased;background:var(--color-bg)}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(70vw 46vh at 108% 30%,rgba(255,120,40,.13),transparent 70%),radial-gradient(80vw 50vh at -12% 82%,rgba(255,120,40,.10),transparent 70%)}
+main{max-width:1240px;padding:0 var(--yan) 80px}::selection{background:var(--am);color:#1a0f06}
+/* açılış */
+.eu{position:relative;margin:0 calc(50% - 50vw);width:100vw;overflow:hidden;color:var(--color-fg);height:clamp(480px,128vw,640px)}
+.eu picture,.eu img{position:absolute;inset:0;width:100%;height:100%}.eu img{object-fit:cover;object-position:50% 30%;animation:yaklas 7s cubic-bezier(.1,.6,.2,1) both}
+.eu::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,8,.35) 0,transparent 18%,transparent 52%,rgba(12,11,8,.82) 84%,var(--color-bg) 100%)}
+.eu strong{position:absolute;z-index:1;left:20px;right:20px;bottom:44px;font:500 clamp(66px,20vw,190px)/.9 var(--bas);letter-spacing:-.05em;text-align:center;animation:gir 1.1s .25s cubic-bezier(.2,.7,.2,1) both}.eu strong i{font-style:normal;background:var(--isik);-webkit-background-clip:text;background-clip:text;color:transparent;padding-right:.06em}
+@keyframes yaklas{from{transform:scale(1.14);opacity:0}25%{opacity:1}}@keyframes gir{from{opacity:0;transform:translateY(34px)}}
+.sg #ust{position:relative;z-index:2;text-align:center;margin:-34px 0 6px!important;font-size:16px}
+.eu picture,.eu::after{-webkit-mask:linear-gradient(#000 72%,transparent);mask:linear-gradient(#000 72%,transparent)}
+/* yüzen cam menü */
+.sg-nav{top:10px;margin:0;padding:5px;gap:2px;border-radius:999px;background:rgba(32,26,23,.74);-webkit-backdrop-filter:blur(20px) saturate(1.5);backdrop-filter:blur(20px) saturate(1.5);border:1px solid rgba(242,239,230,.13);box-shadow:0 14px 40px rgba(0,0,0,.45)}
+.sg-nav button{background:none;border:0;border-radius:999px;padding:0 17px;min-height:46px;font-size:16px;font-weight:500;color:var(--color-fg-muted);transition:color .25s,background .25s}.sg-nav button[aria-current]{background:var(--color-fg);color:#15140f;font-weight:600}
+.sg section[id],.sg details[id]{scroll-margin-top:80px}
+/* cam bölümler */
+.sg>section,.sg>details,.sg>section:not(.sg-kart):not(#yon_endeks),.sg-dhi>section,.sg-dhi>details,.sg-hg{position:relative;background:linear-gradient(180deg,rgba(242,239,230,.062),rgba(242,239,230,.026));border:1px solid rgba(242,239,230,.10);border-radius:28px;padding:30px var(--ic-b) 28px;max-width:none!important;box-sizing:border-box}
+.sg>section#yon_endeks{background:none;border:0;padding:0 var(--yan);border-radius:0}
+.sg h1,.sg h2,.sg section h2[style],.sg summary h2[style]{font-family:var(--bas)!important;font-weight:500!important;font-size:39px!important;line-height:1.05!important;letter-spacing:-.032em;margin:0 0 14px!important;text-wrap:balance}
+.sg h1 i,.sg h2 i{font-style:normal;color:var(--am)}.sg summary h2,.sg summary h2[style]{margin:0!important;font-size:31px!important}
+.sg h3,.sg-tk h3,#taban h3{font-size:19px;font-weight:600;color:var(--color-fg);letter-spacing:-.01em}
+.sg-not{line-height:1.55;font-size:16.5px}.sg-lead{line-height:1.5;font-size:20px}
+.sg-hg h2{font-size:32px!important}.sg-oz{background:none;border:0;padding:0}.sg-oz p{font-size:19px;line-height:1.5;margin:0!important;padding:16px 0;border-top:1px solid var(--color-border-line)}.sg-oz p.sg-not{font-size:16px;padding-bottom:0}.sg-oz b{display:block;color:var(--am);font-weight:500;font-size:16.5px;margin-bottom:3px}
+/* hisse kartları ve halka gösterge */
+.sg-hs{max-width:none;background:rgba(242,239,230,.045);border:1px solid transparent;border-radius:20px;margin:10px 0 0;padding:16px;gap:14px;transition:background .25s,border-color .25s,transform .25s}
+.sg-hs .ad,.sg-pl .ad,.sg-tb .ad,.sg-kr2 .kod{font-family:var(--bas);font-size:25px;font-weight:600;letter-spacing:-.018em;line-height:1.1}.sg-hs em,.sg-str em,.sg-tb em{font-family:Inter,system-ui,sans-serif;letter-spacing:0;line-height:1.45!important}.sg-hs em:first-of-type{margin-top:4px}
+.sg-hs>b{font-size:18px;font-weight:600;text-align:right}
+.sg-hs>b[data-dolu]{--h:74px;width:var(--h);height:var(--h);border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:var(--color-fg);background:radial-gradient(closest-side,#1a1812 calc(100% - 6px),transparent calc(100% - 5px)),conic-gradient(#ff9a4d,#f2efe6 calc(var(--d)*.45%),#f2efe6 calc(var(--d)*1%),rgba(242,239,230,.13) 0)}
+.sg-hs>b[data-dolu] u{text-decoration:none;font:600 27px/.95 var(--bas);letter-spacing:-.04em}.sg-hs>b[data-dolu] small{font-size:13px;font-weight:500;color:var(--color-fg-muted);line-height:1.1}
+/* düğmeler */
+.sg-hep{display:inline-flex;align-items:center;gap:14px;margin-top:20px;padding:0 6px 0 22px;min-height:54px;border:1px solid rgba(242,239,230,.2);border-radius:999px;color:var(--color-fg);text-decoration:none;font-weight:500;transition:background .25s}.sg-hep::after{content:"→";display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:var(--krem);color:var(--mur);font-size:19px}
+.sg-hep:hover{background:rgba(242,239,230,.09)}
+.sg summary{color:var(--color-fg);list-style:none;display:flex;align-items:center;gap:12px;min-height:50px}.sg summary::-webkit-details-marker{display:none}.sg summary::before,.sg-kp>summary::before{content:"+"!important;display:grid;place-items:center;width:30px;height:30px;flex:none;border-radius:50%;background:rgba(242,239,230,.10);color:var(--am);font:400 20px/1 Inter,sans-serif}.sg details[open]>summary::before{content:"−"!important}
+.sg section>details,.sg-kd{margin-top:16px}.sg details p{max-width:68ch}.sg-kd summary{display:flex;line-height:1.35}
+.sg-ara,.sg-sc,#kapi input{background:rgba(242,239,230,.07)!important;border:1px solid rgba(242,239,230,.12);border-radius:18px;min-height:56px;padding:8px 18px;color:var(--color-fg)}.sg-sc{font-size:15.5px;padding:8px 10px 8px 14px}.sg-sc option{background:#1f1d16}.sg-ara::placeholder,#kapi_g::placeholder{color:var(--color-fg-muted);opacity:1}.sg-ara:focus-visible,.sg-sc:focus-visible{outline:2px solid var(--am);outline-offset:0}
+.sg-cp button{background:rgba(242,239,230,.06);border:1px solid rgba(242,239,230,.12);min-height:44px;padding:6px 16px;color:var(--color-fg);transition:background .25s}.sg-cp button[aria-pressed="true"],.sg-donem button[aria-pressed="true"]{background:var(--krem);color:var(--mur);border-color:transparent;font-weight:600}
+.sg-donem{top:74px;gap:2px;margin:18px 0 10px;padding:5px;background:#1c1a14;border:1px solid rgba(242,239,230,.12);border-radius:18px}.sg-donem button{border:0;background:none;font-size:14.5px;font-weight:500;letter-spacing:-.02em;padding:4px 0;min-height:44px;border-radius:13px;color:var(--color-fg-muted)}
+/* piyasanın yönü */
+.sg>.sg-yon{overflow:hidden;padding-top:34px!important;padding-bottom:150px!important}.sg-yon h1{font-size:22px!important;color:var(--color-fg-muted);letter-spacing:-.015em;margin-bottom:14px!important}.sg-yon h1 i{color:inherit}
+.sg-yonad{font:500 clamp(58px,16vw,128px)/.98 var(--bas);letter-spacing:-.042em;margin:0 0 10px;text-wrap:balance}.sg-yonad:not([style*="--color-ok"]):not([style*="--color-bad"]){background:var(--isik);-webkit-background-clip:text;background-clip:text;color:transparent!important;padding-bottom:.2em}
+.sg-yon>:not(.iz){position:relative;z-index:1}.sg-yon .sg-not{margin-top:10px}.iz{position:absolute;left:0;right:0;bottom:0;width:100%;height:150px;pointer-events:none}.iz path{fill:none;stroke:#ff9a4d;stroke-width:2.4;vector-effect:non-scaling-stroke;stroke-linejoin:round;filter:drop-shadow(0 0 7px rgba(255,130,50,.85))}.iz .al{fill:url(#ize);stroke:none;filter:none}
+/* üç endeks: yana kayan kartlar */
+.sg-ucl{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 var(--yan);margin:0 calc(-1*var(--yan));padding:0 var(--yan) 6px;scrollbar-width:none}.sg-ucl::-webkit-scrollbar{display:none}.sg-yonk{flex:0 0 86%;scroll-snap-align:start;background:linear-gradient(180deg,rgba(242,239,230,.075),rgba(242,239,230,.03));border:1px solid rgba(242,239,230,.10);border-radius:28px;padding:24px 20px}.sg-yonk[aria-pressed="true"]{border-color:var(--am);box-shadow:inset 0 0 50px rgba(255,120,40,.13)}.sg-yonk .k{color:var(--color-fg);font-weight:500;font-size:17px}.sg-yonk .v{font:500 31px/1.02 var(--bas);letter-spacing:-.03em;margin:6px 0 10px}
+.sg-olcu{font-size:17px}.sg-olcu div{padding:13px 0}.sg-olcu b{font-weight:600}
+/* büyük rakamlar */
+.sg-kt{gap:16px;margin:8px 0 26px;align-items:flex-end}.sg-kt b,.sg-ag .bas b{font:500 124px/.78 var(--bas);letter-spacing:-.05em;font-variant-numeric:proportional-nums}.sg-kt span,.sg-ag .bas span{font:500 30px/1 var(--bas);letter-spacing:-.035em;color:var(--am)!important}
+.sg-kb{height:8px;border-radius:5px;background:linear-gradient(90deg,#6b2a30,#8a4a22 40%,#ff9a4d 60%,#2f7d58)}.sg-kb i{width:20px;height:20px;top:-6px;margin-left:-10px;border-radius:50%;background:var(--color-fg);box-shadow:0 0 0 5px #15140f,0 0 26px 6px rgba(255,150,80,.7)}.sg-ku{margin-top:14px}
+.sg-ag{background:none;border:0;padding:4px 0 0;max-width:none}.sg-ag .hv{max-width:none;margin:0 -10px}.sg-ag .hv img{display:block;width:min(112%,460px);height:auto;margin:-22px auto -14px;max-width:none;position:relative;left:50%;translate:-50% 0;animation:suzul 6s ease-in-out infinite}.sg-ag .hv img+svg{display:none}@keyframes suzul{50%{transform:translateY(-9px)}}
+.hy{--c:var(--am)!important}.sg-ag .cub,.sg-ag .cub i,.sg-km .cub,.sg-km .cub i,.sg-nt .cub,.sg-nt .cub i{height:6px}.sg-ag .cub i,.sg-km .cub i,.sg-nt .cub i{background:var(--isik);box-shadow:0 0 14px rgba(255,130,50,.6)}
+.sg-ag .alt{margin-top:0;gap:10px;border:0;padding:0}.sg-ag .alt>*{background:rgba(242,239,230,.055);border-radius:20px;padding:16px}.sg-ag .alt b{font:500 40px/1 var(--bas);letter-spacing:-.04em;margin-bottom:4px}
+.sg-olcu.sg-pg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;max-width:none;margin:10px 0 18px}.sg-olcu.sg-pg div{display:flex;flex-direction:column;justify-content:space-between;align-items:flex-start;gap:26px;min-height:138px;box-sizing:border-box;background:rgba(242,239,230,.055);border:0;border-radius:20px;padding:16px}.sg-pg span{font-size:16px;line-height:1.3}.sg-pg b{font:500 clamp(30px,8.5vw,50px)/.95 var(--bas);letter-spacing:-.04em;font-variant-numeric:proportional-nums;white-space:nowrap;text-align:left}.sg-olcu.sg-pg div.yildiz{background:var(--krem);box-shadow:0 8px 46px rgba(255,130,50,.30)}.sg-pg .yildiz span{color:#4a463a}.sg-pg .yildiz b{color:var(--mur)}
+.sg-pl,.sg-tk,.sg-km,.sg-hk,.sg-kr2,.sg-ss,.sg-ay,:is(#sektorler,#altlar),#taban>*{max-width:none}
+/* sektör ve portföy satırı */
+.sg-str{border-color:var(--color-border-line);padding:15px 0}.sg-str .yol{background:rgba(242,239,230,.07);border-radius:5px}.sg-str .yol,.sg-str .yol i{height:8px;border-radius:5px}.sg-str .yol .arti{background:linear-gradient(90deg,#2f8f63,#62d49c);box-shadow:0 0 14px rgba(98,212,156,.35)}.sg-str .yol .eksi{background:linear-gradient(270deg,#a33a49,#ff7684)}.sg-pl .yol i{background:var(--krem)!important}.sg-pl .sg-str:last-child .yol i{background:#6f6a5c!important}.sg-pl .sg-str>b{font:600 23px/1 var(--bas);letter-spacing:-.022em}.sg-pl .sg-str{grid-template-columns:minmax(0,12fr) minmax(0,7fr) 78px}
+:is(#sektorler,#altlar)>:is([data-draw=sek_liste],[data-draw=alt_liste])>.sg-lst>.sg-str:not(.endeks){font-size:20px;font-weight:600}:is(#sektorler,#altlar) .sg-str>b{font:600 23px/1 var(--bas);letter-spacing:-.022em}:is(#sektorler,#altlar) .sg-str.endeks>b{font-weight:500;font-size:20px}
+.sg-str:not(.endeks):has(.yol .arti)>b{color:var(--color-ok)}.sg-str:not(.endeks):has(.yol .eksi)>b{color:var(--color-bad)}
+button.sg-str .ad::before{content:"+"!important;font-weight:400;color:var(--am)}button.sg-str[aria-expanded="true"] .ad::before{content:"−"!important}
+.sg-str .et,.sg-tb .et{border:0;background:rgba(242,239,230,.10);padding:3px 10px;font-weight:500;font-size:14px;line-height:1.4}.sg-str .et.guclen{background:rgba(255,154,77,.17)}.sg-str.vurgu{background:rgba(255,154,77,.10);box-shadow:inset 3px 0 0 var(--am)}
+.sg-hk,.sg-by{background:#1a1812;border:1px solid rgba(242,239,230,.12);border-radius:22px;padding:20px 18px}.sg-hk{margin-top:10px}.sg-hk>.bas strong{font:600 42px/1 var(--bas);letter-spacing:-.05em}
+.sg-tk>div{padding:16px 0}.sg-tk>div>span{color:var(--am);font-weight:500}.sg-kr2>div{padding:24px 0}.sg-kr2 .krr{font:600 25px/1 var(--bas);letter-spacing:-.03em}
+.sg-dhi{gap:16px;padding-top:22px}.sg-dhi>section,.sg-dhi>details{border:0;border-top:1px solid var(--color-border-line);border-radius:0;background:none;padding:26px 0 0}.sg-tip{border-radius:14px}
+/* yavaşça belirme */
+.hazir .sg>section,.hazir .sg>details{opacity:0;transform:translateY(34px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}.hazir .sg>.gorun{opacity:1;transform:none}
+/* şifre ekranı */
+.kilitli main{display:flex;flex-direction:column}.kilitli .eu{order:-1;height:clamp(400px,104vw,560px)}#kapi{width:100%;margin-top:0}#kapi .hv{display:none}#kapi h1{font:500 25px/1.1 var(--bas);letter-spacing:-.03em;margin-bottom:20px}#kapi button{background:var(--isik)!important;color:#1a0f06!important;border-radius:999px;min-height:56px;margin-top:8px;font-weight:600}
+@media(max-width:600px){:is(#sektorler,#altlar)>:is([data-draw=sek_liste],[data-draw=alt_liste]) .sg-str{gap:12px 12px;padding:19px 0}:is(#sektorler,#altlar)>:is([data-draw=sek_liste],[data-draw=alt_liste]) .sg-str .yol{margin-left:0}}
+@media(hover:hover){button.sg-hs:hover{background:rgba(242,239,230,.085);border-color:rgba(255,154,77,.45);transform:translateY(-2px)}.sg-nav button:not([aria-current]):hover{color:var(--color-fg)}}
+/* geniş ekran */
+@media(min-width:1000px){:root{--yan:32px;--ic-b:44px;--sol:410px;--cds-gap-xl:22px}.eu{height:min(88vh,820px)}.eu img{object-position:50% 40%}.eu strong{text-align:left;left:max(48px,calc(50vw - 588px));bottom:150px;right:auto;font-size:clamp(100px,10vw,150px)}.sg #ust{text-align:left;margin:-128px 0 96px 16px!important;font-size:18px}
+.sg-nav{width:max-content;max-width:100%;margin:0 auto}.sg-nav button{padding:0 13px;font-size:15.5px}
+.sg>section:not(.sg-yon):not(#yon_endeks):not(#harita),[data-draw=hosgeldin]>.sg-hg{display:flow-root;padding:56px var(--ic-b) 56px var(--sol)!important;border-radius:36px!important}
+.sg>section:not(.sg-yon):not(#yon_endeks):not(#harita)>h2,.sg>section:not(.sg-yon):not(#yon_endeks):not(#harita)>h2+.sg-not,.sg-hg>h2{float:left;clear:left;width:calc(var(--sol) - var(--ic-b) - 50px);margin-left:calc(var(--ic-b) - var(--sol))!important}
+.sg h2,.sg section h2[style],.sg-hg h2{font-size:48px!important}.sg>.sg-yon{padding:60px var(--ic-b) 230px!important;border-radius:36px!important}.sg-yon .sg-lead,.sg-yon .sg-not{max-width:56ch}.iz{height:230px}
+.sg-ucl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin:0;padding:0!important}.sg-olcu.sg-pg{grid-template-columns:repeat(4,minmax(0,1fr))}.sg-pg b{font-size:36px}.sg-oz p{font-size:21px}.sg>#harita,.sg>details{padding:44px var(--ic-b)!important;border-radius:36px!important}
+[data-draw=one_cikan]{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 12px}[data-draw=one_cikan]>:not(.sg-hs){grid-column:1/-1;justify-self:start}[data-draw=one_cikan]>.sg-hk{justify-self:stretch}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.eu img,.eu strong,.sg-ag .hv img{animation:none}.hazir .sg>section,.hazir .sg>details{opacity:1;transform:none;transition:none}}
+.sg .sg-hs>b[data-dolu]{flex:none}
+/* açılış filmi (uye/hareket.js) */
+.eu .film{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%;-webkit-mask:linear-gradient(#000 72%,transparent);mask:linear-gradient(#000 72%,transparent);z-index:0}.eu::after{z-index:1}.eu strong{z-index:2}
+.eu.ac img:not(.film){opacity:0;animation:none}.eu:not(.ac) picture img{animation:none}.eu.ac strong{opacity:0;animation:none}.eu.ac.oynar strong{opacity:1;animation:gir 1.3s 1.35s cubic-bezier(.16,.8,.2,1) both}.eu:not(.ac) strong{animation:none}
+@media(min-width:1000px){.eu .film{object-position:50% 40%}}
+.sg-yon{--izh:150px}@media(min-width:1000px){.sg-yon{--izh:230px}}.sg-yon>.nokta{position:absolute;right:-3px;width:10px;height:10px;border-radius:50%;background:var(--am);margin-bottom:-5px;z-index:1;box-shadow:0 0 14px 3px var(--am);animation:at 2.2s ease-in-out infinite}@keyframes at{50%{opacity:.35;scale:.7}}
+@media(prefers-reduced-motion:reduce){.nokta{animation:none}}
+/* MÜREKKEP (Enes 26.12.2026: "tamamen her şey bizim logomuzun renginde ama bu sayfa tarzında"). stil_luks.css üstüne gelir: yalnız krem #f2efe6, mürekkep #15140f ve ikisinin ara tonları.
+   Yeşil/kırmızı da yok: artı dolu ve parlak krem, eksi soluk ve taralı; işaret (+/−) zaten yazıda.. */
+:root{--am:#f2efe6;--mavi:#d8cfb5;--color-ok:#f2efe6;--color-bad:#9c937b;--color-warn:#b8b2a2;--iki:#c4ba9e}
+:root{--isik:linear-gradient(135deg,#fffdf6,#efe9da 50%,#c4ba9e)}
+body::before{background:radial-gradient(70vw 46vh at 108% 30%,rgba(242,239,230,.065),transparent 70%),radial-gradient(80vw 50vh at -12% 82%,rgba(242,239,230,.05),transparent 70%)}
+.sg h1 i,.sg h2 i,.sg-oz b,.sg-tk>div>span{color:var(--iki)}.sg-yon h1 i{color:inherit}.sg-kt span,.sg-ag .bas span{color:var(--iki)!important}
+.iz path{stroke:#f2efe6;filter:drop-shadow(0 0 7px rgba(242,239,230,.6))}.iz .al{filter:none;stroke:none}#ize stop{stop-color:#f2efe6}
+.sg-hs>b[data-dolu]{background:radial-gradient(closest-side,#1a1812 calc(100% - 6px),transparent calc(100% - 5px)),conic-gradient(#c4ba9e,#f2efe6 calc(var(--d)*.6%),#f2efe6 calc(var(--d)*1%),rgba(242,239,230,.13) 0)}
+.sg-str .yol .arti{background:var(--krem);box-shadow:0 0 14px rgba(242,239,230,.25)}.sg-str .yol .eksi{background:repeating-linear-gradient(115deg,#9c937b 0 3px,#4d4839 3px 6px)}
+.sg-kb{background:linear-gradient(90deg,#3a362a,#f2efe6)}.sg-kb i{box-shadow:0 0 0 5px #15140f,0 0 24px 5px rgba(242,239,230,.45)}
+.sg-ag .cub i,.sg-km .cub i,.sg-nt .cub i{box-shadow:0 0 14px rgba(242,239,230,.4)}
+.sg-olcu.sg-pg div.yildiz{box-shadow:0 8px 46px rgba(242,239,230,.16)}.sg-yonk[aria-pressed="true"]{border-color:#c4ba9e;box-shadow:inset 0 0 50px rgba(242,239,230,.07)}
+.sg-str .et.guclen{background:rgba(242,239,230,.16)}.sg-str.vurgu{background:rgba(242,239,230,.08)}button.sg-hs:hover{border-color:rgba(242,239,230,.4)}
+.sg-hk .son.iyi{color:var(--color-fg)}
+.sg-nav{background:rgba(31,29,22,.78)}
+/* Artı/eksi renkli (Enes 26.12.2026 onayladı): kremle uyumlu mat yeşil ve kırmızı; halkalar ve düğmeler krem kalır. */
+:root{--color-ok:#86cba0;--color-bad:#ee8c7e}
+.sg-str .yol .arti{background:linear-gradient(90deg,#3f8a5f,#86cba0);box-shadow:0 0 14px rgba(134,203,160,.25)}.sg-str .yol .eksi{background:linear-gradient(270deg,#94463c,#ee8c7e)}
+.sg-km>div>i{color:var(--color-fg)}
+/* şifre doğru girilince: madalyon döner, ışık yayılır, sayfa açılır */
+#acilir{position:fixed;inset:0;z-index:99;display:grid;place-items:center;perspective:1100px;background:radial-gradient(circle at 50% 46%,#24221a,#0c0b08 62%);-webkit-mask:radial-gradient(circle at 50% 46%,transparent var(--ac),#000 calc(var(--ac) + 14vmax));mask:radial-gradient(circle at 50% 46%,transparent var(--ac),#000 calc(var(--ac) + 14vmax));--ac:-15vmax}
+#acilir>div{position:relative;width:min(62vw,330px);translate:0 -4vh;transform-style:preserve-3d}#acilir img{display:block;width:100%;height:auto;-webkit-backface-visibility:hidden;backface-visibility:hidden}#acilir img+img{position:absolute;inset:0}#acilir i{position:absolute;left:50%;top:46%;width:30vmax;height:30vmax;margin:-15vmax;border-radius:50%;background:radial-gradient(circle,#fffdf6,rgba(242,239,230,.55) 30%,transparent 68%);opacity:0}
+
+/* Bilgisayar: şifre kutusu pencerenin altında kalmasın (Enes 26.12.2026: "PC de gözükmüyor"). Yalnız kilit ekranı. */
+@media(min-width:700px){.kilitli .eu{height:clamp(170px,calc(100vh - 330px),560px)}#kapi h1{margin-top:0}}
+@media(min-width:700px) and (max-height:820px){.kilitli .eu strong{bottom:34px;font-size:clamp(56px,14vh,100px)}}
+</style></head><body><main>
+<header class="eu ac">
+<picture><source media="(min-width:1000px)" srcset="giris_yatay.webp"><img src="giris_dik.webp" width="1080" height="1300" alt="EU Finans mührü, yatırım topluluğu" fetchpriority="high"></picture>
+<strong>EU <i>Finans</i></strong>
+</header>
+<div class="sg">
+<p class="sg-not" id="ust" style="margin:0!important">Son güncelleme: <span id="zaman">yükleniyor</span></p>
+<div data-draw="hosgeldin"></div>
+<nav class="sg-nav" aria-label="Bölümler"><button type="button" data-git="ozet">Özet</button><button type="button" data-git="secim">Seçim</button><button type="button" data-git="listem">Listem</button><button type="button" data-git="onecikan">Öne çıkanlar</button><button type="button" data-git="dayananlar">Dayananlar</button><button type="button" data-git="karne">Karne</button><button type="button" data-git="hisse">Hisse sor</button><button type="button" data-git="suzgec">Süzgeç</button><button type="button" data-git="yon">Piyasa</button><button type="button" data-git="sektorler">Sektörler</button><button type="button" data-git="altlar">Alt sektörler</button><button type="button" data-git="harita">Harita</button><button type="button" data-git="takvim">Takvim</button><button type="button" data-git="portfoy">Portföy</button><button type="button" data-git="karar">Sistem ne diyor</button><button type="button" data-git="daha">Daha fazla</button></nav>
+<div data-draw="eski_veri"></div>
+<section class="sg-kart" id="ozet">
+  <h2>Günün özeti</h2>
+  <div class="sg-oz" data-draw="ozet" style="min-height:150px"></div>
+</section>
+<section id="secim">
+  <h2 style="font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title)">Sistemin seçimi</h2>
+  <p class="sg-not">Sistem bütün kuralları sırayla uygular ve bugün en çok hangi alt sektör ve temaları, içlerinden de hangi hisseyi beğenirdi, onu yazar. Basınca nedeni açılır.</p>
+  <div data-draw="secim" style="min-height:300px"></div>
+  <details style="margin-top:12px"><summary>Nasıl seçiyor?</summary>
+    <p>Önce her şeyin hangi durumda olduğuna bakar. Piyasa tepedeyse satış günlerini, düşüyorsa dip denemesinin kaçıncı gününde olduğunu, döndüyse takip gününü ve sonrasındaki satışları sayar. Sektörde de aynıdır: lider olanda bitiyor işareti, yeni yükselende gerçekten gelip gelmediği aranır.</p>
+    <p>Alt sektör ve temalar tek listede yarışır, en çok 20 tanesi yazılır: önce bütün şartları geçenler, yer kalırsa altında ayrı olarak en yakın olanlar. Önce şartlar aranır: üst sıralarda olmak ya da sırası hızla yükselmek, en az iki güçlü hissesi olmak, sert kırılan lideri olmamak. Bugünün liderinde liderlerin kârı da büyümeli. Geniş sektörü zayıf olan ancak hisseleri toplu yükseliyor ve düşüşte bozulmadıysa seçilir.</p>
+    <p>Geçenler arasında bugünün lideri yeni adaydan önce gelir, elektrik, gıda, altın gibi korunma alanları en sona kalır. Piyasa onaylı değilken düşüşte ayakta kalanlar öne alınır, çünkü yeni liderler düşüşte belli olur. Sonra içinde kârı ve satışı hızlı büyüyen hisse olan, sonra 10 özellikten daha çoğu tutan gelir. Hisseleri aynı olan iki grup birlikte seçilmez. Bu sıralama ve 10 üzerinden sayı bizim ölçümüzdür.</p>
+    <p>Her grubun altında kendi en güçlü 5 hissesi yazar: gücü 80 üstü ve 200 günlük ortalamasının üstünde olanlar. Güç eşitse düşüşte az gerileyen önde. Kâr, satış ve bilanço bu sırayı etkilemez; onların sınandığı ayrıntı en alttaki “Hisseler” kutusundadır. Daha az hisse yazıyorsa grupta başka güçlü hisse yoktur.</p>
+    <p>Bu sıralamanın tamamı geçmiş yıllarda denenmedi, çünkü eski günlerin bilanço ve haber verisi elimizde yok. Seçilenlerin sonucu bundan sonra izlenir.</p></details>
+</section>
+<section id="listem">
+  <h2 style="font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title)">Benim listem</h2>
+  <div data-draw="listem" style="min-height:120px"></div>
+</section>
+<section id="onecikan">
+  <h2 style="font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title)">Bugünün öne çıkanları</h2>
+  <p class="sg-not">Bütün listelerden en çok puan alanlar, her hisse bir kez. En yüksek 7 puan, en güçlüler üstte. Basınca kartı açılır. "Orta boy": piyasa değeri 2-10 milyar dolar, daha sert düşebilir.</p>
+  <div data-draw="one_cikan" style="min-height:400px"></div>
+  <h3 style="font-size:var(--cds-font-size-body);font-weight:600;margin:20px 0 4px">Listeye yakın</h3>
+  <p class="sg-not" style="margin:0 0 4px!important">Kârı büyüyen, güçlü ve alanı iyi, ama bir eksiği olduğu için listeye giremeyen hisseler. Yalnız izlemek için, puan ve karneye girmez.</p>
+  <div data-draw="yakin" style="min-height:60px"></div>
+  <details style="margin-top:12px"><summary>Puan nasıl veriliyor?</summary>
+    <p>Kârı ve satışı hızlı büyüyorsa 2 puan. Hisse piyasanın en güçlü %10'undaysa 2 puan. Alanı bütün piyasada ilk %10'daysa 1 puan. Uzun tabanını yeni kırdıysa ya da 30 haftalık ortalaması yükselirken tavanına yaklaştıysa 1 puan. Bu hisselerde hacim de güçlüyse 1 puan daha. En az 4 puan alan listeye girer. 5 ve üstü puan alanlar üstte ayrı durur. 4 puanlılarda tabanı olanlar önce, olmayanlar "izle" diye altta yazılır. Puanı eşit olanlarda büyük şirket orta boydan önce gelir.</p>
+    <p>Liste piyasa değeri 2 milyar doların üstündeki şirketlerden oluşur. Puanın fiyattan hesaplanan kısmı orta boylarda ayrıca denendi: uzun tabanı olup 3 ve üstü puan alan 74 olayın %58'i sonraki 6 ayda S&amp;P 500'ü geçti, büyüklerde 227 olayın %57'si. Ama orta boyların %11'i 6 ayda %30'dan çok düştü, büyüklerin %4'ü.</p>
+    <p>Puanlar geçmiş sınamalarda işe yarayan özelliklere verildi. Lider adayı olmak tek başına işe yaramadığı için puan getirmez, yalnız yazılır. <b>Geçmiş sınaması:</b> 2007-2026 arasında, alanı en güçlü dörtte birde olan 213 uzun taban olayında denendi. 4 ve üstü puan alan 67 olayın %66'sı sonraki 6 ayda S&amp;P 500'ü geçti (ortalama 11 puan), 4'ün altında kalan 146 olayın %44'ü geçti (ortalama 1 puan geride). 5 ve üstü puan alan 30 olayda oran %73, 4 puan alan 37 olayda %59; olay az. Üstünlük 6 ayda belirgin, 3 ayda zayıf. Batan şirketler yok, gerçek oran daha düşük olabilir. Alanı zayıf hisselerde puan işe yaramadı. Tabanı olmayan ama kârı hızlı büyüyen güçlü hisseler (300 olay) S&amp;P 500'ü yalnız %46 geçti, bu yüzden "izle" diye ayrı durur. Al önerisi değildir.</p>
+    <p><b>"Trend bozuldu" ne demek?</b> Hisse son 200 günün ortalama fiyatının altında demektir. Geçmişte 909 olayda bu durumda çıkmak kazancı artırmadı ama büyük kaybı küçülttü: bir yılda %30'dan çok kaybedenler %7'den %2'ye indi. Hemen sat emri değildir.</p></details>
+</section>
+<section id="dayananlar">
+  <h2 style="font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title)">Düşüşte dayananlar</h2>
+  <p class="sg-not">Piyasa düşerken gücünü koruyan sektörler ve hisseler. Yeni yükselişin liderleri bunların içinden çıkabilir.</p>
+  <div data-draw="dayanan" style="min-height:300px"></div>
+  <details style="margin-top:12px"><summary>Neye bakılıyor?</summary>
+    <p><b>Sektörde:</b> düşüşte endeksten az gerilemesi, 1, 3 ve 6 ayı birleştiren genel sırada kendi türünün ilk dörtte birinde olması, son 3 ay ve son ay endeksi geçmesi ve içinde birden çok güçlü hisse olması.</p>
+    <p><b>Hissede:</b> gücü 90 üstü olanlar, güçlü bir sektör ya da temanın ilk üçünden girer. Kâr ve satış şartı yoktur, hızlı büyüyenin yanında yazar. Endeksin 2,5 katından fazla düşen ya da güç çizgisi bozulan elenir. Sıra güce göredir, güç eşitse düşüşte az gerileyen öne geçer. Alım yerine bakılmaz.</p>
+    <p>Geçmişte en çok düşen hisseler geride kaldı, ama en az düşen hisse ve sektörler her zaman en iyi olmadı. Bu yüzden liste tek başına alım sebebi değildir.</p></details>
+</section>
+<section id="karne">
+  <h2 style="font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title)">Öne çıkanların karnesi</h2>
+  <p class="sg-not" style="margin:0 0 8px!important">Listeye giren her hisse sonra ne yaptı? Kaybedenler de yazılır.</p>
+  <div data-draw="karne" style="min-height:60px"></div>
+  <details style="margin-top:12px"><summary>Karne nasıl tutuluyor?</summary>
+    <p>Kapanışta öne çıkanlar listesinde olan her hisse o günün kapanış fiyatıyla kaydedilir ve listeden çıksa bile 6 ay izlenir. Kayıt silinmez. Fark, hissenin getirisinden S&amp;P 500'ün aynı süredeki getirisi çıkarılarak bulunur.</p>
+    <p>Liste kapanıştan sonra yayımlanır, gerçekte alınabilecek fiyat biraz farklıdır. Temettü ve işlem maliyeti sayılmaz. İlk haftalardaki sonuç şans olabilir, asıl ölçü 6 aydır. Al önerisi değildir.</p></details>
+</section>
+<section id="hisse">
+  <h2 style="font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title)">Hisse sor</h2>
+  <p class="sg-not">Kodunu ya da adını yaz, sistemin o hisse için ne düşündüğünü gör.</p>
+  <input class="sg-ara" type="search" data-hissesor placeholder="Örnek: DIS" aria-label="Hisse kodu ya da adı" autocomplete="off" autocapitalize="characters" spellcheck="false">
+  <div data-draw="hisse_sor" style="min-height:44px;margin-top:8px"></div>
+</section>
+<section id="suzgec">
+  <h2 style="font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title)">Hisse süzgeci</h2>
+  <p class="sg-not">Aradığın özellikleri seç, uyan hisseler gelsin. Basınca kartı açılır.</p>
+  <div data-draw="suzgec" style="min-height:520px"></div>
+  <details id="not_nasil" style="margin-top:12px"><summary>Not nasıl veriliyor?</summary>
+    <p>Not, hissenin bugünkü durumunu 100 üzerinden özetler. <b>Güç 30:</b> son 3, 6 ve 12 ayda panodaki bütün hisseler içindeki yeri. <b>Trend 25:</b> 200 günlük ortalamasının üstünde olması. <b>Geri çekilmemiş 15:</b> fiyatın 1, 3, 6 ve 12 ay önceki seviyelerin altına düşmemesi. <b>Alanı 15:</b> alt sektörünün ya da temasının bütün alanlar içindeki yeri. <b>Sakinlik 15:</b> fiyatının sert savrulmaması. 80 ve üstü çok güçlü, 60-79 güçlü, 40-59 orta, 20-39 zayıf, 20 altı çok zayıf.</p>
+    <p><b>Geçmiş sınaması:</b> 2000-2026 arasında 387 hissede denendi. Notu 20'nin altındaki hisselerin %20'si sonraki 6 ayda %30'dan çok kaybetti, 60 ve üstündekilerin %5'i. Bu fark 27 yılın 26'sında çıktı; 2008 krizinde çıkmadı, o yıl yüksek notlular da sert düştü. Notu 40'ın altındaki listelerin %13'ü 6 ayda %15'ten çok kaybetti, 70 ve üstündekilerin %5'i.</p>
+    <p><b>Not kazancı haber vermez.</b> Yüksek notlu hisseler S&amp;P 500'ü ötekilerden daha sık geçmedi. Not "ne kadar sağlam" sorusunun cevabıdır, "ne kadar kazandırır" sorusunun değil. 7 üzerinden verilen puan ise başkadır: uzun tabandan çıkan fırsatları arar.</p>
+    <p><b>Çok oynak</b>, fiyatı en sert hareket eden beşte birdir. Geçmişte bunların %16'sı 6 ayda %30'dan çok kaybetti, ötekilerin %5'i. Birkaç formül denenip en tutarlısı seçildi, bugünkü piyasada fark daha küçük olabilir. Verinin büyük kısmında batan şirketler yok. Süzgeç arama aracıdır, çıkan hisseler al önerisi değildir.</p></details>
+</section>
+<section class="sg-yon" id="yon">
+  <h1 id="yon_baslik">Piyasanın yönü</h1>
+  <div data-draw="yon_genel" style="min-height:180px"></div>
+</section>
+<section class="sg-ucl" id="yon_endeks" data-draw="yon_kart" style="min-height:300px"></section>
+<details class="sg-kart sg-kp" id="yon_gecmis"><summary><h2>Son bir yılda durum nasıl değişti?</h2></summary>
+  <p class="sg-not">Yukarıdan endeks seç. Düz gri çizgi 50 günlük, noktalı çizgi 200 günlük ortalama.</p>
+  <div class="sg-renk"><span><i style="background:var(--color-ok)"></i>Yükseliş onaylı</span><span><i style="background:var(--color-warn)"></i>Baskı altında</span><span><i class="sg-r0"></i>Yükselişe geçebilir</span><span><i style="background:var(--color-bad);opacity:.45"></i>Düzeltme</span><span><i style="background:var(--color-bad)"></i>Ayı piyasası</span></div>
+  <div class="sg-cz" data-draw="yon_grafik"></div>
+  <p class="sg-not" data-draw="yon_kaynak">—</p>
+</details>
+<details id="yon_kural"><summary>Bu durumlar neye göre yazılıyor?</summary>
+  <p><b>Yükseliş onaylı:</b> Düzeltmeden sonra endeks 50 günlük ortalamasının üstünde üç gün kalmış ve satış günü az.</p>
+  <p><b>Baskı altında:</b> Son 25 günde en az 4 satış günü var ya da endeks iki gündür 50 günlük ortalamanın altında. Satış günü, endeksin bir önceki günden yüksek hacimle en az %0,2 düştüğü gündür.</p>
+  <p><b>Gizli satış:</b> Hacim arttığı halde endeksin zirveye yakınken ilerleyemediği ve günün alt yarısında kapandığı gün. Durumu değiştirmez, ayrıca yazılır.</p>
+  <p><b>Düzeltme:</b> Endeks 50 günlük ortalamanın altında ve zirvesinden %7 düşmüş, ya da satış günü 6 olmuş ve düşüş %4'ü geçmiş. %10 düşüş tek başına yeter.</p>
+  <p><b>Yükselişe geçebilir:</b> Dipten sonra en erken 4. günde, artan hacimle en az %1,25 yükseliş gelmiş. Vadeli işlemlerin kapandığı günlerin şişkin hacmi sayılmaz. İki üç günlük yükseliş bu yüzden hiçbir zaman dönüş sayılmaz.</p>
+  <p><b>Ayı piyasası:</b> Kapanış zirveden %20 aşağıda. O gün düzeltme yazısı kalkar. Çıkmak için dört şart birlikte gerekir: dipten %20 yükseliş, 200 günlük ortalamanın üstünde 10 gün, 50 günlüğün 200 günlüğü geçmesi ve 200 günlüğün yükselmesi. Yeni zirve de ayıyı bitirir.</p>
+  <p>Kurallar O'Neil'in yönteminden uyarlandı, IBD'nin resmi görüşü değildir. IBD ayrıca editör yorumu kullanır, bazı günler farklı yazabilir. Yalnız tamamlanmış günler hesaba girer.</p></details>
+<section class="sg-kart" id="korku">
+  <h2>Korku ve Açgözlülük endeksi</h2>
+  <div data-draw="korku" style="min-height:150px"></div>
+</section>
+<section id="sektorler">
+  <h2 id="sek_ad" style="font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title)">Sektörler</h2>
+  <p class="sg-not">Süreyi seç, sektöre bas: alt sektörleri sıralı açılır. Alt sektöre basınca onun en iyi hisseleri ve lider adayları gelir. Altta sektörün tamamının en iyileri var. S&amp;P 500 ve Nasdaq 100 de listede: üstlerinde kalan onları geçmiş demek.</p>
+  <input class="sg-ara" type="search" data-sekara placeholder="Alt sektör ya da konu ara: oyun, altın" aria-label="Alt sektör ya da konu ara">
+  <div class="sg-donem" role="group" aria-label="Süre">
+    <button type="button" data-donem="g1">1 gün</button><button type="button" data-donem="h1">1 hafta</button><button type="button" data-donem="a1">1 ay</button><button type="button" data-donem="a3">3 ay</button><button type="button" data-donem="a6">6 ay</button><button type="button" data-donem="y1">1 yıl</button>
+  </div>
+  <p class="sg-not" style="margin:4px 0!important" data-draw="sek_baslik">—</p>
+  <div data-draw="sek_liste" style="min-height:560px"></div>
+  <details id="sek_acik" style="margin-top:12px"><summary>Bu sayılar nereden geliyor?</summary>
+    <p>Sektör ve alt dallar Finviz'in sınıflamasıdır: içindeki şirketlerin piyasa değerine göre ağırlıklı getirisi. Temalar, yanında kodu yazan borsa yatırım fonuyla ölçülür; içindeki hisselerin çoğu o fonların portföyünden, birkaçı elle seçildi. S&amp;P 500 için SPY, Nasdaq 100 için QQQ fonu kullanılır.</p>
+    <p>Sektör, alt dal ve temalar borsa günlerinde iki kez güncellenir: açılıştan 1 saat sonra ve kapanıştan yarım saat sonra. Aradaki hareket görünmez, "Son güncelleme" saatine bak. 1 gün, o saate kadarki günlük değişimdir. Tire, o kadar geçmiş olmadığını gösterir.</p>
+    <p>En üstteki "Sıradaki lider olabilecekler" bütün sektör, alt sektör ve temalardan şartı sağlayanları toplar. Sektörün altındaki yazı da aynı ölçüyle kimin öne geçtiğini söyler. <b>Genel sıra</b> son 1, 3 ve 6 ayın sıralarını birleştirir: son ay %50, 3 ay %30, 6 ay %20 sayılır, yani bugünün gücü ağır basar. <b>Şu anki lider:</b> genel sırada alt sektörlerin ilk %10'unda (ana sektörde ilk 3'te ve son ayda, ya da 3 ve 6 ayın ikisinde S&amp;P 500'ün önünde). <b>Yeni lider olma potansiyeli var:</b> henüz lider değil, ama son 3 ayda ilk %10'a girmiş ve son ayda da endeksin önünde, son ayda ilk %10'a, 3 ayda ilk %15'e girmiş, ya da genel sırada ilk %20'de olup sırası yükseliyor (ana sektörde 3 ayda ilk 3, son ayda endeksin önünde ve hisselerinin en az %40'ı endeksi geçiyor). Tek hisseye kanmamak için alt sektörde en az 4 şirket ve en az 2 güçlü hisse aranır. 2005'ten bugüne denememizde böyle alt sektörlerin yaklaşık %20'si üç ay sonra liderdi, lider olmayanların bütününde bu oran %10. Son ay ağır bastığı için lider listesi eskisinden sık değişir. Yani çoğu yine de lider olmaz. Lider olmak hisselerinin daha çok kazandıracağı anlamına da gelmedi. Grubun en güçlü 3 hissesi yazılır, çünkü denemede lider grubun ilk üçü ötekilerden iyi gitti. "Neden" satırı haberlerden yazılır ve en geç üç haftada bir yenilenir; sebep bulunamadıysa öyle yazar.</p>
+    <p>Sektörün yanındaki etiket S&amp;P 500'e göre okunur. <b>Sağlam:</b> 6, 3 ve 1 ayda önde. <b>Güçlü:</b> son ayda ve 3 ya da 6 aydan birinde önde. <b>Dinleniyor ya da yoruluyor:</b> 3 ve 6 ayda önde, son ayda geride. <b>Yeni aday:</b> yalnız son ayda, en az 2 puan önde. <b>Geride:</b> bunların hiçbiri. Garanti değildir.</p>
+    <p>Liderin altındaki cümle gücün sürüp sürmediğini söyler. Üç bozulma işaretine bakılır: en güçlü üç hissesinden biri sert düştü mü, güçlü hisselerinin çoğu endeksin gerisinde mi, grubun kendisi son ayda geride mi. Hiçbiri yoksa güçlü kalıyor, biri varsa izlenir, iki ve üstünde yeni alım yapılmaz. Bu işaretler geçmiş denememizde bozulmayı tek başına haber vermedi, uyarı olarak okunmalı.</p>
+    <p>En iyi hisseler ve lider adayları piyasa değeri 2 milyar doların üstünde olan şirketlerden seçilir; 10 milyarın altındakilerde ayrıca günde en az 300 bin hisse işlem görme şartı var ve ayrı başlık altında, kendi aralarında sıralanırlar; küçük şirket daha sert oynadığı için büyüklerle aynı sıraya konmaz. Adaylar 100 puanla sıralanır: 65 puan son 1, 3 ve 6 aylık getiri; 15 puan son çeyrekte kârın en az %25, satışın en az %25 artması (şirket kârda olmalı); 10 puan son 3 yılda kârın yılda en az %25 büyümesi; 10 puan özkaynak kârlılığının en az %15 olması. Adın altındaki "kâr 2/3", son üç şarttan ikisini geçtiğini söyler. Bu sıralama geçmişte sınanmadı. Alt sektörün lider adayları, son 1, 3 ve 6 ayın üçünde de hem kendi alt sektörünü hem S&amp;P 500'ü geçenlerdir. Lider adayları kuralının benzeri geçmişte sınandı: yalnız getiriye bakınca sonraki 6 ayda S&amp;P 500'ü geçme oranı %50 çıktı. Yani bugün kimin güçlü olduğunu gösterir, yarını haber vermez; al önerisi değildir.</p>
+    <p>Güç puanı, hissenin bütün ABD hisseleri içindeki sırasıdır: 90, hisselerin %90'ından güçlü demek. Geçmişi gösterir, tek başına al işareti sayılmaz.</p></details>
+</section>
+<section id="altlar">
+  <h2 style="font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title)">Alt sektörler ve temalar</h2>
+  <p class="sg-not">Yukarıdaki listenin aynısı, yalnız alt sektörler ve temalarla. Lider mi, lider adayı mı, adının altında yazar. Basınca nedeni ve hisseleri açılır.</p>
+  <div class="sg-donem" role="group" aria-label="Süre">
+    <button type="button" data-donem="g1">1 gün</button><button type="button" data-donem="h1">1 hafta</button><button type="button" data-donem="a1">1 ay</button><button type="button" data-donem="a3">3 ay</button><button type="button" data-donem="a6">6 ay</button><button type="button" data-donem="y1">1 yıl</button>
+  </div>
+  <p class="sg-not" style="margin:4px 0!important" data-draw="alt_baslik">—</p>
+  <div data-draw="alt_liste" style="min-height:560px"></div>
+</section>
+<section class="sg-kart" id="harita" data-embeddable>
+  <h2>Kim güçleniyor, kim zayıflıyor?</h2>
+  <p class="sg-not">Sağa gittikçe son 3 ay, yukarı çıktıkça son 1 ay S&amp;P 500'den güçlü. Birim: yüzde puan fark. Büyük nokta sektör, küçük nokta alt sektör, kare tema. Basınca adı ve sayıları çıkar. Orta kısım açık görünsün diye uçlar sıkıştırıldı.</p>
+  <div class="sg-cz" data-draw="harita" style="min-height:460px"></div>
+</section>
+<section id="takvim">
+  <h2 style="font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title)">Haftanın takvimi</h2>
+  <p class="sg-not">Piyasayı en çok etkileyen ABD verileri ve büyük şirket bilançoları, Türkiye saatiyle.</p>
+  <div data-draw="takvim" style="min-height:240px"></div>
+</section>
+<section id="portfoy">
+  <h2 style="font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title)">Portföyümüz</h2>
+  <div id="portfoy_ic" style="min-height:300px"></div>
+</section>
+<section id="karar">
+  <h2 style="font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title)">Sistem portföyümüz için ne diyor?</h2>
+  <div id="karar_ic" style="min-height:200px"></div>
+  <details style="margin-top:12px"><summary>Kararlar ne demek?</summary>
+    <p><b>Sür:</b> eğilim bozulmadı, hisse taşınır.</p>
+    <p><b>Bir parça sat:</b> zayıflama var, bir bölümü satılır, kalanı çıkış yerine kadar taşınır.</p>
+    <p><b>Kalanını sat:</b> çıkış yerine geldi ya da eğilim bozuldu.</p></details>
+</section>
+<details class="sg-kp sg-dh" id="daha"><summary><h2 style="font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title)">Daha fazla</h2></summary>
+<p class="sg-not sg-dha">Sırası değişen alt sektörler, uzun tabandan çıkanlar ve düşüşte dayananlar.</p>
+<div class="sg-dhi">
+<details class="sg-kp" id="siradegisen"><summary><h2 style="font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title)">Bu hafta sırası değişen alt sektörler</h2></summary>
+  <p class="sg-not">144 alt sektörün 3 aylık getiri sıralaması: bir hafta önceki yeri ve şimdiki yeri. Hızlı yükselenin süreceği garanti değil.</p>
+  <div data-draw="sira_degisen" style="min-height:300px"></div>
+</details>
+<section id="taban">
+  <h2 style="font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title)">Uzun tabandan çıkanlar</h2>
+  <p class="sg-not">En güçlü gruplardaki hisselerden, sert düşüp en az 2 yıl aynı tavanın altında yatay kalanlar. Gri çizgi tavan, yüzde fiyatın tavana uzaklığı.</p>
+  <div data-draw="taban" style="min-height:400px"></div>
+  <details style="margin-top:12px"><summary>Bu hisseler nasıl seçiliyor?</summary>
+    <p>Önce güçlü gruplar bulunur: bütün alt dallar ve temalar son 3 ve 6 aydaki getirisine göre sıralanır, ilk dörtte birde olup S&amp;P 500'ü iki sürede de geçenler alınır. Hisse yalnız bu grupların içinden seçilir. Hissenin altındaki sıralar herkesi kendi içinde karşılaştırır: sektör 11 sektör içinde, alt dal kendi sektörünün alt dalları içinde, tema temalar içinde. "Teması güçlü" ya da "Alt sektörü güçlü": hissenin alanı bütün piyasada ilk %10'da. "Sektörü geride": sektör son 3 ayda S&amp;P 500'den kötü, alanı da ilk %10'da değil. Zayıf bir sektörün güçlü bir alt dalı olabilir.</p>
+    <p>Piyasa değeri 2 milyar doların üstünde. Tabandan önce en az %40 düşmüş, tavana ayrı zamanlarda en az 2 kez gelip dönmüş, 40 haftalık ortalaması artık düşmüyor. "Yeni kırdı": son 8 haftada tavanı geçti. "Tavana yakın": tavana %10'dan az kaldı. Hacim, kırdığı haftanın önceki 40 haftanın ortalamasına oranıdır; yüksek olması kırılışın güçlü olduğunu düşündürür.</p>
+    <p>Puan en çok 7, sayfanın her yerinde aynı: yeni kırdıysa ya da ortalaması yükselirken tavana yakınsa 1, son çeyrekte kârı en az %25 ve satışı en az %25 artmışsa (şirket kârda) 2, hisse son 3, 6 ve 12 ayda piyasanın en güçlü %10'undaysa 2, alanı bütün piyasada ilk %10'daysa 1, hacmi güçlüyse 1. Hacim yeni kıranda normalin en az 1,4 katı, tavana yakın olanda yükselen haftaların hacmi düşenlerin en az 1,25 katı demek. Hacim şart değildir, ama eşit puanda hacmi yüksek olan önce gelir.</p>
+    <p>En beğendikleri en az 4 puan alanlardır, en çok 3 hisse çıkar. Kırılmaya en hazır olanlarda ayrıca 30 haftalık ortalamanın yükselmesi şarttır. Güç iki puan, çünkü geçmişte çok güçlü olanların %64'ü S&amp;P 500'ü geçti, ötekilerin %48'i.</p>
+    <p>Satın alınmakta olduğu için fiyatı kilitlenen hisseler elenir. Uzun taban kırılması 1994-2026 arasında 127 hissede sınandı: 72 kırılımın %57'si 6 ay sonra S&amp;P 500'ü geçti. Kâr ve grup şartı sınanamadı, batan şirketler veride yok. Yani neredeyse yarısı tutmaz, fiyat yeniden tabana dönebilir. Al önerisi değildir.</p></details>
+</section>
+</div>
+</details>
+<p class="sg-not" id="alt">Bu sayfa yalnız bilgi verir, yatırım tavsiyesi değildir. Fiyatlar gecikmeli olabilir. Sektör ve takvim verisi finviz.com, endeks verisi finviz.com ve Alpha Vantage, duygu endeksi CNN.</p>
+</div>
+</main>
+<script src="d3.min.js?v=91211109"></script>
+<script src="hisse.js?v=66490e42"></script>
+<script src="hayvan.js?v=6bbcecd8"></script>
+<script src="kilit.js?v=1ad4cc92"></script>
+<script src="kabuk.js?v=b6f16a4f"></script>
+<script src="cizim.js?v=11b68fd9"></script>
+<script src="listem.js?v=882a4edd"></script>
+<script src="hosgeldin.js?v=4e20aa03"></script>
+<script src="portfoy.js?v=6f7144d8"></script>
+<script src="karar.js?v=c6e4b379"></script>
+<script src="suslu.js?v=f478d22a"></script>
+<script src="hareket.js?v=04eb6c97"></script>
+</body></html>
